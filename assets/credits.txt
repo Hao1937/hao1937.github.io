@@ -1,0 +1,17 @@
+Newsreader and DM Sans — local Latin web fonts from Fontsource. See the accompanying SIL Open Font Licenses.
+
+Guitar portrait — AI-assisted collage based on Yuhao Wang’s portrait. The formal portrait is the original photograph.
+Hexapod — 90° wall-climbing simulation in Isaac Lab. The film combines stills at 5, 45 and 65 seconds with the original 25–33 s clip. The four selectable frames correspond to 5, 25, 45 and 65 s. The preview plays the moving portion at 2× and the player opens at 1×. The upper-right timestamps refer to the source recording.
+Rosmaster X3 — platform image from Yahboom Technology, https://github.com/YahboomTechnology/ROSMASTERX3/blob/main/X3.jpg
+The paired images are the original input and YOLOv5 bottle-detection output saved during the project. Both detections carry the generic label “bottle”. No class-specific performance is inferred from this image.
+RoboClock — frame 100 of two stationary 25 Hz head-camera captures at 4.00 s, one second after the cue changed. The lower images enlarge the same on-screen region. The metric counts frames closer to the new instruction texture. Source https://github.com/roboclockai/roboclock/pull/7
+TurtleBot 4 and quadrotor — project recordings, silent web encodes.
+
+SO-101 — real robot recording by Yuhao Wang. The video shows three 10-second excerpts at original speed, starting at 0, 24 and 49.67 s. The preview loops the third excerpt.
+
+Animated previews
+nav-loop is the 2–17.5 s excerpt of the TurtleBot 4 recording at 2.25× speed. fly-loop is a crop of the final 7 s of the hovering recording at normal speed.
+
+Robot-Use Agents — RoboClock Sports B4 simulation from the December 19, 2026 development run. The real-time excerpts show the right-hand panel’s overhead camera. Simulation continues during inference. Stop and restart captions follow the traffic light in the recording. The preview uses seconds 5–15.6.
+
+Pokémon — Transformer completion outputs from Yuhao Wang’s ML2026 HW04 notebook, rendered directly from saved pixel indices with the original course palette (lca0503/ml2025-hw4-pokemon and lca0503/ml2025-hw4-colormap). The first 12 rows are the input and the remaining 8 are predictions. The animation reveals those rows. The six validation samples use zero-based indices 38, 11, 51, 64, 25 and 37. The six thumbnails follow that order. Decoding methods are greedy, T=0.7 p=0.75, T=1 p=0.75 and T=1 p=0.80. The blind preference results compare two CNN evaluators separately from GAN training.
